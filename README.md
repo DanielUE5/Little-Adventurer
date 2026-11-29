@@ -3,7 +3,7 @@
 Little Adventurer is a 2D pixel-art action platformer prototype built with Unity. Take control of a nimble adventurer, move through the level, and fight Skeleton Knights using responsive platforming and melee combat.
 
 > [!IMPORTANT]
-> **Development status:** Little Adventurer is still a work in progress. The current public build does not yet include a win condition or a level-completion screen.
+> **Development status:** Little Adventurer is complete and consists of a single main level. No further development or additional levels are planned.
 
 ## Play in your browser
 
